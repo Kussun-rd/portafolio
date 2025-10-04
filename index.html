@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rodrigo Diaz Isla | Portafolio Profesional</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://kit.fontawesome.com/a2d9a6e58d.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top bg-dark shadow-sm">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#inicio">Rodrigo Diaz Isla</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link" href="#perfil">Perfil</a></li>
+        <li class="nav-item"><a class="nav-link" href="#proyectos">Proyectos</a></li>
+        <li class="nav-item"><a class="nav-link" href="#noticias">Noticias</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<section id="inicio" class="hero d-flex align-items-center text-center text-white">
+  <canvas id="particles"></canvas>
+  <div class="container position-relative" data-aos="zoom-in">
+    <img src="img/foto.png" alt="Foto de Rodrigo Díaz Isla" class="rounded-circle shadow-lg mb-3 profile-img animate-float">
+    <h1 class="display-5 fw-bold mb-2">Rodrigo Daniel Diaz Isla</h1>
+    <p class="lead mb-4">Diseñador y Desarrollador de Software | Innovación & Tecnología Web</p>
+    <a href="https://www.linkedin.com/in/rodrigodiazi" target="_blank" class="btn btn-primary btn-glow me-2"><i class="fab fa-linkedin"></i> LinkedIn</a>
+    <a href="#contacto" class="btn btn-outline-light btn-glow">Contáctame</a>
+  </div>
+</section>
+
+<section id="perfil" class="py-4 bg-light">
+  <div class="container" data-aos="fade-up">
+    <h2 class="section-title text-center mb-3">Perfil Profesional</h2>
+    <p class="text-center lead mb-4">Apasionado por el desarrollo de aplicaciones móviles y sistemas web innovadores. Me destaco por mi liderazgo, adaptabilidad y trabajo bajo presión.</p>
+
+    <div class="row g-4 justify-content-center mb-4">
+      <div class="col-md-5" data-aos="fade-right">
+        <h4><i class="fas fa-tools text-primary"></i> Competencias</h4>
+        <ul>
+          <li>Kotlin, Python, HTML, CSS, Flutter</li>
+          <li>React, Django, Laravel, MySQL</li>
+          <li>Scrum y metodologías ágiles</li>
+          <li>Integración con APIs (ChatGPT, Google)</li>
+        </ul>
+      </div>
+      <div class="col-md-5" data-aos="fade-left">
+        <h4><i class="fas fa-bullseye text-primary"></i> Objetivo Profesional</h4>
+        <p>Desarrollar soluciones tecnológicas que integren inteligencia artificial y mejoren la experiencia del usuario mediante plataformas web y móviles intuitivas.</p>
+      </div>
+    </div>
+
+    <div class="highlight-box mx-auto mt-3" data-aos="zoom-in">
+      <div class="highlight-header">
+        <i class="fas fa-star text-warning me-2"></i><strong>Experiencia y Logros Destacados</strong>
+      </div>
+      <ul class="mb-0">
+        <li><strong>Pasantía:</strong> Programador Full Stack en EFSRT Tecsup (2025) — Proyecto TecCreate, generador de presentaciones IA.</li>
+        <li><strong>Proyecto Integrador:</strong> TecEats (4to Ciclo) — Jefe de grupo y desarrollador móvil bajo metodología Scrum.</li>
+        <li><strong>Proyecto Integrador:</strong> Veterinaria FOX (3er Ciclo) — UI y Frontend Developer con Laravel y simulador de pagos.</li>
+        <li><strong>Certificaciones:</strong> Ciberseguridad (Cisco) y Ciencia de Datos (Cisco).</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="proyectos" class="py-4">
+  <div class="container" data-aos="fade-up">
+    <h2 class="section-title text-center mb-4 text-white">Proyectos</h2>
+    <div class="row g-4 justify-content-center">
+      <div class="col-md-5">
+        <div class="card project-card h-100 shadow-lg" data-aos="fade-up" data-aos-delay="100">
+          <img src="img/teccreate.jpg" class="card-img-top" alt="Proyecto TecCreate">
+          <div class="card-body">
+            <h5 class="card-title">TecCreate – Generador de Presentaciones IA</h5>
+            <p class="card-text">Sistema web con React + Django que genera diapositivas mediante prompts, integrando la API de ChatGPT y almacenamiento en la nube.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-5">
+        <div class="card project-card h-100 shadow-lg" data-aos="fade-up" data-aos-delay="250">
+          <img src="img/teceats.png" class="card-img-top" alt="Proyecto TecEats">
+          <div class="card-body">
+            <h5 class="card-title">TecEats</h5>
+            <p class="card-text">Aplicativo móvil con Kotlin y MySQL que permite visualizar menús y realizar pedidos en tiempo real bajo metodología Scrum.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="noticias" class="py-4 bg-light">
+  <div class="container" data-aos="fade-up">
+    <h2 class="section-title text-center mb-4">Noticias y Artículos</h2>
+    <div class="row g-4">
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+        <div class="card h-100 shadow-sm hover-rise">
+          <div class="card-body">
+            <h5 class="card-title">El futuro del desarrollo móvil</h5>
+            <p class="card-text">El auge del desarrollo de apps en la región impulsa la demanda de expertos en frameworks multiplataforma.</p>
+            <small class="text-muted">TechLatam (2024)</small>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+        <div class="card h-100 shadow-sm hover-rise">
+          <div class="card-body">
+            <h5 class="card-title">Integración de IA en proyectos educativos</h5>
+            <p class="card-text">La inteligencia artificial está transformando los procesos de aprendizaje con nuevas oportunidades.</p>
+            <small class="text-muted">Innovación Digital (2024)</small>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="500">
+        <div class="card h-100 shadow-sm hover-rise">
+          <div class="card-body">
+            <h5 class="card-title">AI-powered Web Systems</h5>
+            <p class="card-text">AI is revolutionizing workflows, making developer skills more valuable than ever.</p>
+            <small class="text-muted">Software Today (2024)</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contacto" class="py-4 text-white">
+  <div class="container" data-aos="fade-up">
+    <h2 class="section-title text-center mb-4">Contacto</h2>
+    <div class="text-center">
+      <p><i class="fas fa-envelope"></i> rodrigo.diaz.i@tecsup.edu.pe</p>
+      <p><i class="fas fa-phone"></i> 946 529 608</p>
+      <div class="social-icons mt-3">
+        <a href="https://www.linkedin.com/in/rodrigodiazi" target="_blank" class="me-3"><i class="fab fa-linkedin fa-lg"></i></a>
+        <a href="#" target="_blank" class="me-3"><i class="fab fa-github fa-lg"></i></a>
+        <a href="#" target="_blank"><i class="fab fa-instagram fa-lg"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="text-center py-3 bg-dark text-light">
+  <small>© 2025 Rodrigo Daniel Diaz Isla | Todos los derechos reservados</small>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+AOS.init({ duration: 900, once: false });
+const canvas = document.getElementById('particles');
+const ctx = canvas.getContext('2d');
+let particlesArray = [];
+
+function resizeCanvas() {
+  canvas.width = window.innerWidth;
+  canvas.height = window.innerHeight;
+}
+window.addEventListener('resize', resizeCanvas);
+resizeCanvas();
+
+class Particle {
+  constructor() {
+    this.x = Math.random() * canvas.width;
+    this.y = Math.random() * canvas.height;
+    this.size = Math.random() * 2;
+    this.speedX = Math.random() * 0.3 - 0.15;
+    this.speedY = Math.random() * 0.3 - 0.15;
+  }
+  update() {
+    this.x += this.speedX;
+    this.y += this.speedY;
+    if (this.x < 0 || this.x > canvas.width) this.speedX *= -1;
+    if (this.y < 0 || this.y > canvas.height) this.speedY *= -1;
+  }
+  draw() {
+    ctx.fillStyle = "rgba(255,255,255,0.5)";
+    ctx.beginPath();
+    ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+    ctx.fill();
+  }
+}
+function initParticles() {
+  particlesArray = [];
+  for (let i = 0; i < 60; i++) particlesArray.push(new Particle());
+}
+function animate() {
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+  particlesArray.forEach(p => { p.update(); p.draw(); });
+  requestAnimationFrame(animate);
+}
+initParticles();
+animate();
+</script>
+</body>
+</html>
